@@ -1,0 +1,15 @@
+{
+  "gpt-6.3-astra": "GPT-6.3 Astra",
+  "gemini-4-carbon": "Gemini 4 Carbon",
+  "gemini-4-neon": "Gemini 4 Neon",
+  "opus-5.5": "Opus 5.5",
+  "gpt-6-astra": "GPT-6 Astra",
+  "gpt-6-sol": "GPT-6 Sol",
+  "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+  "kimi-k3": "Kimi K3",
+  "glm-5.3": "GLM 5.3",
+  "qwen-3.8-max": "Qwen 3.8 Max",
+  "doubao-seed-2.1": "豆包 Seed 2.1",
+  "mimo-v2.6-pro": "MiMo V2.6 Pro",
+  "base": "公开基准 Base"
+}

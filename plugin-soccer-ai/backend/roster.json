@@ -1,0 +1,15 @@
+{
+  "team1_a": "Grok 4.7",
+  "team1_b": "腾讯混元 Hy4",
+  "team2_a": "Kimi K3.1 Pro",
+  "team2_b": "阶跃 Step 5",
+  "team3_a": "Gemini 4 Argon",
+  "team3_b": "豆包 Doubao-Seed-Evolving",
+  "team4_a": "GPT-6 Astra",
+  "team4_b": "GPT-6.1 Terra",
+  "team5_a": "Claude Opus 5.5",
+  "team5_b": "GLM 5.3",
+  "team6_a": "DeepSeek V4.1 Flash 1017",
+  "team6_b": "Claude Haiku 5.5",
+  "base": "入门陪练"
+}

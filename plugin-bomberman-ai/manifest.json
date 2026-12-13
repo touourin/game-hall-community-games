@@ -1,0 +1,41 @@
+{
+  "$schema": "../plugin.schema.json",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": "meow-ai-arena contributors / Game Hall Contributors",
+  "license": "MIT",
+  "id": "plugin-bomberman-ai",
+  "name": "炸弹人 · AI 对战",
+  "description": "与自选 AI 在随机迷宫中实时交锋，炸开木箱，避开火焰和逐步收缩的边界。",
+  "category": "实时对战",
+  "tone": "bomberman-ai",
+  "roomLayout": "immersive",
+  "players": {
+    "min": 1,
+    "max": 1,
+    "label": "1 人 vs 1–9 AI"
+  },
+  "capabilities": {
+    "guests": false,
+    "spectators": true,
+    "spectatorFrames": false,
+    "firstPlayer": false,
+    "undoActions": [],
+    "drawRequests": false,
+    "replay": false,
+    "ai": false
+  },
+  "records": {
+    "scoreKind": "outcome"
+  },
+  "defaultOptions": {
+    "listed": false,
+    "allowSpectators": true
+  },
+  "ruleLabels": [
+    "2–10 位选手",
+    "空格放弹",
+    "十字火焰 3 格",
+    "生存分＋击杀分"
+  ]
+}

@@ -18,3 +18,10 @@ coverage/
 /tmp/
 /output/
 /outputs/
+
+# Native opponents are built for the current host, not checked in.
+/plugin-land-ai/backend/bin/
+/plugin-bomberman-ai/backend/bin/
+/plugin-soccer-ai/backend/bin/
+/plugin-tank-ai/backend/bin/
+/plugin-ctf-ai/backend/bin/

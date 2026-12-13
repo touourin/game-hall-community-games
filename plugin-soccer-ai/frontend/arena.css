@@ -1,0 +1,126 @@
+.arena {
+  container-type: inline-size;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--text);
+  --selected: color-mix(in srgb, var(--accent) 12%, var(--surface-inset));
+  font-size: 14px;
+}
+.arena:fullscreen {
+  background: var(--surface-inset);
+  padding: 10px;
+  overflow: auto;
+}
+h3, p { margin: 0; }
+h3 { font-size: 16px; }
+p { color: var(--muted); font-size: 13px; line-height: 1.65; }
+h3 + p { margin-top: 4px; }
+.selection, .match {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(235px, 30%) minmax(0, 1fr);
+  max-width: 1100px;
+  align-items: start;
+  margin: auto;
+}
+.panel, .field {
+  display: grid;
+  min-width: 0;
+  border-radius: 18px;
+  background: var(--surface-glass);
+  border: 1px solid var(--line);
+}
+.panel { padding: clamp(12px, 2cqw, 20px); gap: 15px; }
+header, .seat, .pick, .row, .controls, .tools { display: flex; gap: 9px; align-items: center; }
+header { justify-content: space-between; font-variant-numeric: tabular-nums; }
+.choices, .seats { display: grid; gap: 8px; }
+.choices { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pick, .seat, .controls button {
+  min-width: 0;
+  min-height: 46px;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 650;
+  background: var(--surface-inset);
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 8px;
+  cursor: pointer;
+}
+.seat { text-align: left; padding: 10px; }
+.seat b, .row i {
+  display: grid;
+  place-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--line);
+}
+.seat strong, .row b { margin-left: auto; font-size: 13px; }
+.seat strong { max-width: 50%; }
+.pick { position: relative; text-align: left; min-height: 68px; }
+.pick svg { position: absolute; top: 4px; right: 4px; color: var(--accent); }
+.pick span, .row span, .seat strong, .row strong { overflow-wrap: anywhere; line-height: 1.35; }
+.pick img, .row img { object-fit: contain; width: 44px; height: 44px; flex: none; }
+.pick:enabled:hover, .seat:enabled:hover, .mine, button[aria-pressed=true] {
+  background: var(--selected);
+  border-color: var(--accent);
+}
+button:disabled { cursor: default; }
+button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.match { grid-template-columns: minmax(0, 1fr) minmax(235px, 28%); }
+.field { padding: 10px; gap: 8px; }
+.field header { padding: 0 4px; font-size: 13px; }
+.field header span { font-weight: bold; font-size: 17px; }
+.stage { position: relative; display: grid; place-items: center; border-radius: 12px; background: #101e30; overflow: hidden; }
+canvas { display: block; width: min(100%, 95svh); height: auto; }
+.arena:fullscreen canvas { width: min(100%, 112svh); }
+.notice {
+  position: absolute;
+  top: 41%;
+  padding: 10px 18px;
+  background: #091b30e8;
+  color: white;
+  border-radius: 14px;
+  font-size: 22px;
+  text-align: center;
+}
+.controls { justify-content: center; gap: clamp(6px, 2cqw, 16px); user-select: none; touch-action: none; }
+.controls button { display: grid; place-content: center; touch-action: none; -webkit-touch-callout: none; }
+.controls button:disabled { opacity: .45; }
+.controls button[aria-pressed=true] { color: var(--accent); }
+.controls .action { min-height: 62px; width: clamp(48px, 16%, 100px); padding: 4px; }
+.action small { color: var(--muted); }
+.dpad { display: grid; grid-template-columns: repeat(3, clamp(40px, 9cqw, 58px)); gap: 4px; }
+.dpad button { min-height: 40px; padding: 0; }
+.L, .R { grid-row: 1 / 3; align-self: center; height: 54px; }
+.U, .D { grid-column: 2; }
+.R { grid-column: 3; }
+.stats { gap: 8px; }
+.stats h3 { font-size: 14px; }
+.stats > h3 { margin-top: 8px; }
+.row { min-width: 0; padding: 6px; border-radius: 10px; }
+.row i { width: 11px; height: 11px; flex: none; }
+.mine b { color: var(--accent); }
+@container (max-width: 860px) {
+  .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (max-width: 700px) {
+  .selection, .match { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .panel { gap: 10px; }
+  .setup { grid-template-columns: 1fr; }
+  .field { padding: 5px; }
+  .field header, .pick { font-size: 12px; }
+  .field header span { font-size: 14px; }
+  .pick { gap: 4px; padding: 5px; min-height: 56px; }
+  .pick img { width: 33px; height: 36px; }
+  .pick svg { width: 10px; right: 2px; top: 0; }
+}
+@container (max-width: 310px) {
+  .controls { gap: 4px; }
+  .dpad { grid-template-columns: repeat(3, 34px); }
+  .controls .action { width: 42px; }
+  .field header { gap: 4px; }
+  .tools { gap: 2px; }
+  .pick { flex-direction: column; text-align: center; justify-content: center; }
+}

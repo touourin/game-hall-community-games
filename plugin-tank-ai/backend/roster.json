@@ -1,0 +1,20 @@
+{
+  "gpt-6.3-astra": "GPT-6.3 Astra",
+  "gemini-4-carbon": "Gemini 4 Carbon",
+  "gemini-4-neon": "Gemini 4 Neon",
+  "gpt-6-astra": "GPT-6 Astra",
+  "gpt-6.1-sol": "GPT-6.1 Sol",
+  "gpt-6.1-sol-ultrafast": "GPT-6.1 Sol Ultrafast",
+  "gemini-4-argon": "Gemini 4 Argon",
+  "opus-5.5": "Opus 5.5",
+  "grok-4.7": "Grok 4.7",
+  "muse-wonder-full": "Muse Wonder Full",
+  "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+  "kimi-k3": "Kimi K3",
+  "glm-5.3": "GLM 5.3",
+  "qwen-3.8-max": "Qwen 3.8 Max",
+  "doubao-seed-evolving": "豆包 Seed Evolving",
+  "haiku-5.5": "Haiku 5.5",
+  "mimo-v2.6-pro": "MiMo V2.6 Pro",
+  "base": "公开基准 Base"
+}

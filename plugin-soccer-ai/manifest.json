@@ -1,0 +1,42 @@
+{
+  "$schema": "../plugin.schema.json",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": "meow-ai-arena contributors / Game Hall Contributors",
+  "license": "MIT",
+  "id": "plugin-soccer-ai",
+  "name": "足球 · AI 对战",
+  "description": "两人搭档迎战 AI 双人组。在切角球场上跑位、传球，攻入右侧球门。",
+  "category": "实时对战",
+  "tone": "soccer-ai",
+  "roomLayout": "immersive",
+  "players": {
+    "min": 1,
+    "max": 2,
+    "label": "1–2 人组队 vs AI"
+  },
+  "capabilities": {
+    "guests": true,
+    "spectators": true,
+    "spectatorFrames": false,
+    "firstPlayer": false,
+    "undoActions": [],
+    "drawRequests": false,
+    "replay": false,
+    "ai": false
+  },
+  "records": {
+    "scoreKind": "outcome"
+  },
+  "defaultOptions": {
+    "listed": true,
+    "allowGuests": true,
+    "allowSpectators": true
+  },
+  "ruleLabels": [
+    "2 对 2",
+    "每人一名球员",
+    "空格踢球",
+    "1200 步"
+  ]
+}

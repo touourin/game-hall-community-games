@@ -81,12 +81,6 @@
       "order": 220
     },
     {
-      "id": "plugin-manila",
-      "path": "plugin-manila",
-      "status": "enabled",
-      "order": 230
-    },
-    {
       "id": "plugin-dead-mans-draw",
       "path": "plugin-dead-mans-draw",
       "status": "enabled",

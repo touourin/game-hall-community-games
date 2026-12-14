@@ -81,12 +81,6 @@
       "order": 220
     },
     {
-      "id": "plugin-manila",
-      "path": "plugin-manila",
-      "status": "enabled",
-      "order": 230
-    },
-    {
       "id": "plugin-dead-mans-draw",
       "path": "plugin-dead-mans-draw",
       "status": "enabled",
@@ -109,6 +103,36 @@
       "path": "plugin-splendor",
       "status": "enabled",
       "order": 270
+    },
+    {
+      "id": "plugin-land-ai",
+      "path": "plugin-land-ai",
+      "status": "enabled",
+      "order": 280
+    },
+    {
+      "id": "plugin-bomberman-ai",
+      "path": "plugin-bomberman-ai",
+      "status": "enabled",
+      "order": 290
+    },
+    {
+      "id": "plugin-soccer-ai",
+      "path": "plugin-soccer-ai",
+      "status": "enabled",
+      "order": 300
+    },
+    {
+      "id": "plugin-tank-ai",
+      "path": "plugin-tank-ai",
+      "status": "enabled",
+      "order": 310
+    },
+    {
+      "id": "plugin-ctf-ai",
+      "path": "plugin-ctf-ai",
+      "status": "enabled",
+      "order": 320
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "gpt-6.3-astra": "GPT-6.3 Astra",
+  "gemini-4neon": "Gemini 4 Neon",
+  "sonnet-5": "Sonnet 5.5",
+  "anchor-sparring": "陪练 Sparring",
+  "gemini-4carbon": "Gemini 4 Carbon",
+  "opus-5.5": "Opus 5.5",
+  "gpt-6-astra": "GPT-6 Astra",
+  "gpt-6-sol": "GPT-6 Sol",
+  "mimo-2.6-pro": "MiMo V2.6 Pro",
+  "kimi-k3": "Kimi K3",
+  "anchor-greedy": "Greedy",
+  "glm-5.3": "GLM 5.3",
+  "mystery-model": "MiniMax M3.1 Flash",
+  "deepseek-4.1f": "DeepSeek V4.1 Flash",
+  "anchor-random": "Random"
+}

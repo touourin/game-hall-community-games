@@ -1,0 +1,42 @@
+{
+  "$schema": "../plugin.schema.json",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": "meow-ai-arena contributors / Game Hall Contributors",
+  "license": "MIT",
+  "id": "plugin-tank-ai",
+  "name": "坦克大战 · AI 对战",
+  "description": "三名队员各驾驶一辆坦克，守护己方基地，协力突破 AI 防线。",
+  "category": "实时对战",
+  "tone": "tank-ai",
+  "roomLayout": "immersive",
+  "players": {
+    "min": 1,
+    "max": 3,
+    "label": "1–3 人组队 vs AI"
+  },
+  "capabilities": {
+    "guests": true,
+    "spectators": true,
+    "spectatorFrames": false,
+    "firstPlayer": false,
+    "undoActions": [],
+    "drawRequests": false,
+    "replay": false,
+    "ai": false
+  },
+  "records": {
+    "scoreKind": "outcome"
+  },
+  "defaultOptions": {
+    "listed": true,
+    "allowGuests": true,
+    "allowSpectators": true
+  },
+  "ruleLabels": [
+    "3 对 3",
+    "每人一辆坦克",
+    "空格开火",
+    "300 回合"
+  ]
+}

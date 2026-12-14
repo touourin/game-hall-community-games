@@ -1,0 +1,18 @@
+{
+  "gpt-6.3-astra": "GPT-6.3 Astra",
+  "gemini-4-carbon": "Gemini 4 Carbon",
+  "gemini-4-neon": "Gemini 4 Neon",
+  "gpt-6-astra": "GPT-6 Astra",
+  "gpt-6.1-sol": "GPT-6.1 Sol",
+  "opus-5.5": "Opus 5.5",
+  "sonnet-5.5": "Sonnet 5.5",
+  "fable-5.1": "Fable 5.1",
+  "deepseek-v4.1-flash": "DeepSeek V4.1 Flash",
+  "kimi-k3": "Kimi K3",
+  "glm-5.3": "GLM 5.3",
+  "qwen-3.8-max": "Qwen 3.8 Max",
+  "doubao-seed-2.1-turbo": "豆包 Seed 2.1 Turbo",
+  "minimax-m4": "MiniMax M4",
+  "mimo-v2.6-pro": "MiMo V2.6 Pro",
+  "base": "公开基准 Base"
+}

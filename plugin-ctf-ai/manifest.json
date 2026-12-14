@@ -1,0 +1,42 @@
+{
+  "$schema": "../plugin.schema.json",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": "meow-ai-arena contributors / Game Hall Contributors",
+  "license": "MIT",
+  "id": "plugin-ctf-ai",
+  "name": "夺旗 · AI 对战",
+  "description": "三人组队与多个 AI 阵营争夺中立旗，带旗返回己方基地得分。",
+  "category": "实时对战",
+  "tone": "ctf-ai",
+  "roomLayout": "immersive",
+  "players": {
+    "min": 1,
+    "max": 3,
+    "label": "1–3 人组队 vs AI"
+  },
+  "capabilities": {
+    "guests": true,
+    "spectators": true,
+    "spectatorFrames": false,
+    "firstPlayer": false,
+    "undoActions": [],
+    "drawRequests": false,
+    "replay": false,
+    "ai": false
+  },
+  "records": {
+    "scoreKind": "outcome"
+  },
+  "defaultOptions": {
+    "listed": true,
+    "allowGuests": true,
+    "allowSpectators": true
+  },
+  "ruleLabels": [
+    "每队 3 人",
+    "每人一个角色",
+    "带旗回家",
+    "400 回合"
+  ]
+}

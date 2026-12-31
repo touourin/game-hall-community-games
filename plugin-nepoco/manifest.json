@@ -1,0 +1,32 @@
+{
+  "$schema": "../plugin.schema.json",
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "author": "Game Hall Contributors",
+  "license": "UNLICENSED",
+  "id": "plugin-nepoco",
+  "name": "全员关系户",
+  "description": "捏个自己的像素小人，和同事挤进四人办公室。签到领币，把今天的好人卡送给谁？",
+  "category": "社交养成",
+  "tone": "nepoco",
+  "launchMode": "persistent",
+  "roomLayout": "immersive",
+  "players": {
+    "min": 1,
+    "max": 4,
+    "label": "1–4 人"
+  },
+  "capabilities": {
+    "guests": false,
+    "spectators": false,
+    "spectatorFrames": false,
+    "firstPlayer": false,
+    "undoActions": [],
+    "drawRequests": false,
+    "replay": false,
+    "ai": false
+  },
+  "records": {
+    "scoreKind": "outcome"
+  }
+}

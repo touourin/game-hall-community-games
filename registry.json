@@ -133,6 +133,12 @@
       "path": "plugin-ctf-ai",
       "status": "enabled",
       "order": 320
+    },
+    {
+      "id": "plugin-nepoco",
+      "path": "plugin-nepoco",
+      "status": "enabled",
+      "order": 330
     }
   ]
 }

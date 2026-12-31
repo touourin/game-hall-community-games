@@ -1,0 +1,36 @@
+name: Notify game hall
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  notify:
+    if: github.repository == 'touourin/game-hall-community-games' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment: release-notify
+    steps:
+      - name: Require a merge into main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/commits/$GITHUB_SHA/pulls" |
+            jq -e --arg sha "$GITHUB_SHA" --arg repo "$GITHUB_REPOSITORY" 'any(.[]; .merged_at and .merge_commit_sha == $sha and .base.ref == "main" and .base.repo.full_name == $repo)'
+      - uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        id: notify
+        with:
+          app-id: ${{ vars.RELEASE_APP_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          owner: touourin
+          repositories: game-hall
+          permission-actions: write
+      - name: Request an ordinary build
+        env:
+          GH_TOKEN: ${{ steps.notify.outputs.token }}
+        run: |
+          gh api -X POST repos/touourin/game-hall/actions/workflows/release.yml/dispatches \
+            -f ref=main -f "inputs[community]=$GITHUB_SHA"
